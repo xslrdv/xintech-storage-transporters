@@ -1,0 +1,61 @@
+{
+  "multipart": [
+    {
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_core" }
+    },
+
+    {
+      "when": { "north": "connected" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_arm" }
+    },
+    {
+      "when": { "north": "extract" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_extract" }
+    },
+
+    {
+      "when": { "east": "connected" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_arm", "y": 90 }
+    },
+    {
+      "when": { "east": "extract" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_extract", "y": 90 }
+    },
+
+    {
+      "when": { "south": "connected" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_arm", "y": 180 }
+    },
+    {
+      "when": { "south": "extract" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_extract", "y": 180 }
+    },
+
+    {
+      "when": { "west": "connected" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_arm", "y": 270 }
+    },
+    {
+      "when": { "west": "extract" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_extract", "y": 270 }
+    },
+
+    {
+      "when": { "up": "connected" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_arm", "x": 270 }
+    },
+    {
+      "when": { "up": "extract" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_extract", "x": 270 }
+    },
+
+    {
+      "when": { "down": "connected" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_arm", "x": 90 }
+    },
+    {
+      "when": { "down": "extract" },
+      "apply": { "model": "xintech_storage_transporters:block/energy_transporter_extract", "x": 90 }
+    }
+  ]
+}

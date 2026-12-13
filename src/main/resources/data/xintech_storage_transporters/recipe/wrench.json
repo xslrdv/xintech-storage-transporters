@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "xintech:xinte_ingot",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "xintech_storage_transporters:wrench",
+    "count": 1
+  }
+}

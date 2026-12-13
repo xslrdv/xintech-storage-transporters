@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GXG",
+    " G "
+  ],
+  "key": {
+    "X": "xintech:xinte_casing",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "xintech_storage_transporters:fluid_container",
+    "count": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "block.xintech_storage_transporters.item_container": "Item Container",
+  "container.xintech_storage_transporters.item_container": "Item Container",
+  "tooltip.xintech_storage_transporters.item_container": "Storage: %s slots",
+
+  "block.xintech_storage_transporters.item_cluster": "Item Cluster",
+  "container.xintech_storage_transporters.item_cluster": "Item Cluster",
+  "gui.xintech_storage_transporters.item_cluster.take_stack": "Take stack",
+  "gui.xintech_storage_transporters.item_cluster.take_one": "Take item",
+  "tooltip.xintech_storage_transporters.item_cluster": "Storage: 1 slot, up to %s items",
+
+  "gui.xintech_storage_transporters.empty": "Empty",
+  "gui.xintech_storage_transporters.energy": "Energy",
+  "tooltip.xintech_storage_transporters.stored_energy": "Energy: %s",
+  "tooltip.xintech_storage_transporters.stored_fluid": "%s: %s",
+  "tooltip.xintech_storage_transporters.capacity": "Capacity: %s",
+  "tooltip.xintech_storage_transporters.item_transfer": "Transfer: %s items/s",
+  "tooltip.xintech_storage_transporters.fluid_transfer": "Transfer: %s mB/s",
+  "tooltip.xintech_storage_transporters.energy_transfer": "Transfer: %s FE/t",
+
+  "block.xintech_storage_transporters.fluid_container": "Fluid Container",
+  "container.xintech_storage_transporters.fluid_container": "Fluid Container",
+
+  "item.xintech_storage_transporters.energy_container": "Energy Container",
+  "block.xintech_storage_transporters.energy_container": "Energy Container",
+  "container.xintech_storage_transporters.energy_container": "Energy Container",
+
+  "block.xintech_storage_transporters.item_transporter": "Item Transporter",
+  "block.xintech_storage_transporters.fluid_transporter": "Fluid Transporter",
+  "block.xintech_storage_transporters.energy_transporter": "Energy Transporter",
+
+  "item.xintech_storage_transporters.wrench": "Wrench",
+  "tooltip.xintech_storage_transporters.wrench.desc": "Configurator for setting transporter operating modes.",
+  "tooltip.xintech_storage_transporters.wrench.modes": "Modes: Normal, Extract, and Disabled."
+}

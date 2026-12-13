@@ -1,0 +1,35 @@
+{
+  "block.xintech_storage_transporters.item_container": "Kontener na przedmioty",
+  "container.xintech_storage_transporters.item_container": "Kontener na przedmioty",
+  "tooltip.xintech_storage_transporters.item_container": "Pojemność: %s slotów",
+
+  "block.xintech_storage_transporters.item_cluster": "Klaster przedmiotów",
+  "container.xintech_storage_transporters.item_cluster": "Klaster przedmiotów",
+  "gui.xintech_storage_transporters.item_cluster.take_stack": "Weź stos",
+  "gui.xintech_storage_transporters.item_cluster.take_one": "Weź przedmiot",
+  "tooltip.xintech_storage_transporters.item_cluster": "Pojemność: 1 slot, do %s przedmiotów",
+
+  "gui.xintech_storage_transporters.empty": "Pusty",
+  "gui.xintech_storage_transporters.energy": "Energia",
+  "tooltip.xintech_storage_transporters.stored_energy": "Energia: %s",
+  "tooltip.xintech_storage_transporters.stored_fluid": "%s: %s",
+  "tooltip.xintech_storage_transporters.capacity": "Pojemność: %s",
+  "tooltip.xintech_storage_transporters.item_transfer": "Transfer: %s przedm./s",
+  "tooltip.xintech_storage_transporters.fluid_transfer": "Transfer: %s mB/s",
+  "tooltip.xintech_storage_transporters.energy_transfer": "Transfer: %s FE/t",
+
+  "block.xintech_storage_transporters.fluid_container": "Kontener na płyny",
+  "container.xintech_storage_transporters.fluid_container": "Kontener na płyny",
+
+  "item.xintech_storage_transporters.energy_container": "Kontener energii",
+  "block.xintech_storage_transporters.energy_container": "Kontener energii",
+  "container.xintech_storage_transporters.energy_container": "Kontener energii",
+
+  "block.xintech_storage_transporters.item_transporter": "Transporter przedmiotów",
+  "block.xintech_storage_transporters.fluid_transporter": "Transporter płynów",
+  "block.xintech_storage_transporters.energy_transporter": "Transporter energii",
+
+  "item.xintech_storage_transporters.wrench": "Klucz",
+  "tooltip.xintech_storage_transporters.wrench.desc": "Konfigurator do ustawiania trybów pracy transporterów.",
+  "tooltip.xintech_storage_transporters.wrench.modes": "Tryby: Normalny, Ekstrakcja i Wyłączony."
+}

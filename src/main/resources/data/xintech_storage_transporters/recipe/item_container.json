@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "xintech:xinte_casing",
+    "#c:chests/wooden"
+  ],
+  "result": {
+    "id": "xintech_storage_transporters:item_container",
+    "count": 1
+  }
+}

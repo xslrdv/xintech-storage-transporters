@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "xintech_storage_transporters:block/fluid_transporter_core"
+  }
+}

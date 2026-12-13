@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "DRD",
+    " X ",
+    "DRD"
+  ],
+  "key": {
+    "X": "xintech:xinte_ingot",
+    "D": "minecraft:deepslate",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "xintech_storage_transporters:item_transporter",
+    "count": 8
+  }
+}

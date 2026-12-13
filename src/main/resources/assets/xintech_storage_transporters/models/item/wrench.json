@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "xintech_storage_transporters:item/wrench"
+  }
+}

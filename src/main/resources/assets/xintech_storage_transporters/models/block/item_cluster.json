@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "xintech_storage_transporters:block/item_cluster_front",
+    "side": "xintech_storage_transporters:block/item_cluster_side",
+    "top": "xintech_storage_transporters:block/item_cluster_side",
+    "bottom": "xintech_storage_transporters:block/item_cluster_side"
+  }
+}

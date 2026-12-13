@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "DGD",
+    " X ",
+    "DGD"
+  ],
+  "key": {
+    "X": "xintech:xinte_ingot",
+    "D": "minecraft:deepslate",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "xintech_storage_transporters:fluid_transporter",
+    "count": 8
+  }
+}

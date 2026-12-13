@@ -1,0 +1,35 @@
+{
+  "block.xintech_storage_transporters.item_container": "Item-Container",
+  "container.xintech_storage_transporters.item_container": "Item-Container",
+  "tooltip.xintech_storage_transporters.item_container": "Speicher: %s Slots",
+
+  "block.xintech_storage_transporters.item_cluster": "Item-Cluster",
+  "container.xintech_storage_transporters.item_cluster": "Item-Cluster",
+  "gui.xintech_storage_transporters.item_cluster.take_stack": "Stapel nehmen",
+  "gui.xintech_storage_transporters.item_cluster.take_one": "Item nehmen",
+  "tooltip.xintech_storage_transporters.item_cluster": "Speicher: 1 Slot, bis zu %s Items",
+
+  "gui.xintech_storage_transporters.empty": "Leer",
+  "gui.xintech_storage_transporters.energy": "Energie",
+  "tooltip.xintech_storage_transporters.stored_energy": "Energie: %s",
+  "tooltip.xintech_storage_transporters.stored_fluid": "%s: %s",
+  "tooltip.xintech_storage_transporters.capacity": "Kapazität: %s",
+  "tooltip.xintech_storage_transporters.item_transfer": "Transfer: %s Items/s",
+  "tooltip.xintech_storage_transporters.fluid_transfer": "Transfer: %s mB/s",
+  "tooltip.xintech_storage_transporters.energy_transfer": "Transfer: %s FE/t",
+
+  "block.xintech_storage_transporters.fluid_container": "Flüssigkeits-Container",
+  "container.xintech_storage_transporters.fluid_container": "Flüssigkeits-Container",
+
+  "item.xintech_storage_transporters.energy_container": "Energie-Container",
+  "block.xintech_storage_transporters.energy_container": "Energie-Container",
+  "container.xintech_storage_transporters.energy_container": "Energie-Container",
+
+  "block.xintech_storage_transporters.item_transporter": "Item-Transporter",
+  "block.xintech_storage_transporters.fluid_transporter": "Flüssigkeits-Transporter",
+  "block.xintech_storage_transporters.energy_transporter": "Energie-Transporter",
+
+  "item.xintech_storage_transporters.wrench": "Schraubenschlüssel",
+  "tooltip.xintech_storage_transporters.wrench.desc": "Konfigurator zum Einstellen der Transporter-Betriebsmodi.",
+  "tooltip.xintech_storage_transporters.wrench.modes": "Modi: Normal, Extrahieren und Deaktiviert."
+}

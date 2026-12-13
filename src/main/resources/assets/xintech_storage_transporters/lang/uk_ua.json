@@ -1,0 +1,35 @@
+{
+  "block.xintech_storage_transporters.item_container": "Контейнер предметів",
+  "container.xintech_storage_transporters.item_container": "Контейнер предметів",
+  "tooltip.xintech_storage_transporters.item_container": "Сховище: %s слотів",
+
+  "block.xintech_storage_transporters.item_cluster": "Кластер предметів",
+  "container.xintech_storage_transporters.item_cluster": "Кластер предметів",
+  "gui.xintech_storage_transporters.item_cluster.take_stack": "Взяти стак",
+  "gui.xintech_storage_transporters.item_cluster.take_one": "Взяти предмет",
+  "tooltip.xintech_storage_transporters.item_cluster": "Сховище: 1 слот, до %s предметів",
+
+  "gui.xintech_storage_transporters.empty": "Порожньо",
+  "gui.xintech_storage_transporters.energy": "Енергія",
+  "tooltip.xintech_storage_transporters.stored_energy": "Енергія: %s",
+  "tooltip.xintech_storage_transporters.stored_fluid": "%s: %s",
+  "tooltip.xintech_storage_transporters.capacity": "Ємність: %s",
+  "tooltip.xintech_storage_transporters.item_transfer": "Передача: %s предм./с",
+  "tooltip.xintech_storage_transporters.fluid_transfer": "Передача: %s мБ/с",
+  "tooltip.xintech_storage_transporters.energy_transfer": "Передача: %s FE/т",
+
+  "block.xintech_storage_transporters.fluid_container": "Контейнер рідин",
+  "container.xintech_storage_transporters.fluid_container": "Контейнер рідин",
+
+  "item.xintech_storage_transporters.energy_container": "Контейнер енергії",
+  "block.xintech_storage_transporters.energy_container": "Контейнер енергії",
+  "container.xintech_storage_transporters.energy_container": "Контейнер енергії",
+
+  "block.xintech_storage_transporters.item_transporter": "Транспортер предметів",
+  "block.xintech_storage_transporters.fluid_transporter": "Транспортер рідин",
+  "block.xintech_storage_transporters.energy_transporter": "Транспортер енергії",
+
+  "item.xintech_storage_transporters.wrench": "Гайковий ключ",
+  "tooltip.xintech_storage_transporters.wrench.desc": "Конфігуратор для налаштування режимів роботи транспортерів.",
+  "tooltip.xintech_storage_transporters.wrench.modes": "Режими: Звичайний, Витягування та Вимкнено."
+}

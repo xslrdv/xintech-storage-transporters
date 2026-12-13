@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "DCD",
+    " X ",
+    "DCD"
+  ],
+  "key": {
+    "X": "xintech:xinte_ingot",
+    "D": "minecraft:deepslate",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "xintech_storage_transporters:energy_transporter",
+    "count": 8
+  }
+}

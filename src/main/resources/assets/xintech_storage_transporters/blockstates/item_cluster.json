@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "xintech_storage_transporters:block/item_cluster"
+    },
+    "facing=east": {
+      "model": "xintech_storage_transporters:block/item_cluster",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "xintech_storage_transporters:block/item_cluster",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "xintech_storage_transporters:block/item_cluster",
+      "y": 270
+    }
+  }
+}

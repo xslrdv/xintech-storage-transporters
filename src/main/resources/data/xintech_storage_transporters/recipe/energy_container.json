@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "RXR",
+    " A "
+  ],
+  "key": {
+    "X": "xintech:xinte_casing",
+    "M": "xintech:microchip",
+    "A": "xintech:accumulator",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "xintech_storage_transporters:energy_container",
+    "count": 1
+  }
+}

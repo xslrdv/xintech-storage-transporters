@@ -1,0 +1,37 @@
+package com.xslrdv.xintech.storagetransporters.item;
+
+import com.xslrdv.xintech.storagetransporters.block.entity.EnergyContainerBlockEntity;
+import com.xslrdv.xintech.storagetransporters.registry.ModDataComponents;
+
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.Block;
+
+public class EnergyContainerBlockItem extends BlockItem {
+
+    public EnergyContainerBlockItem(Block block, Properties properties) {
+        super(block, properties);
+    }
+
+    @Override
+    public boolean isBarVisible(ItemStack stack) {
+        return getStoredEnergy(stack) > 0;
+    }
+
+    @Override
+    public int getBarWidth(ItemStack stack) {
+        int energy = getStoredEnergy(stack);
+        int capacity = EnergyContainerBlockEntity.CAPACITY;
+        return Math.round(13.0F * energy / capacity);
+    }
+
+    @Override
+    public int getBarColor(ItemStack stack) {
+        return 0xff0000;
+
+    }
+
+    private static int getStoredEnergy(ItemStack stack) {
+        return stack.getOrDefault(ModDataComponents.STORED_ENERGY.get(), 0);
+    }
+}

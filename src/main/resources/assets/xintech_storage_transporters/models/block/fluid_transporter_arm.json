@@ -1,0 +1,7 @@
+{
+  "parent": "xintech_storage_transporters:block/item_transporter_arm",
+  "textures": {
+    "0": "xintech_storage_transporters:block/fluid_transporter",
+    "particle": "xintech_storage_transporters:block/fluid_transporter"
+  }
+}

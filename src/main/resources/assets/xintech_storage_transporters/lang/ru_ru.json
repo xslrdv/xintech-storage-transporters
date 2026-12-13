@@ -1,0 +1,35 @@
+{
+  "block.xintech_storage_transporters.item_container": "Контейнер предметов",
+  "container.xintech_storage_transporters.item_container": "Контейнер предметов",
+  "tooltip.xintech_storage_transporters.item_container": "Хранилище: %s слотов",
+
+  "block.xintech_storage_transporters.item_cluster": "Кластер предметов",
+  "container.xintech_storage_transporters.item_cluster": "Кластер предметов",
+  "gui.xintech_storage_transporters.item_cluster.take_stack": "Взять стак",
+  "gui.xintech_storage_transporters.item_cluster.take_one": "Взять предмет",
+  "tooltip.xintech_storage_transporters.item_cluster": "Хранилище: 1 слот, до %s предметов",
+
+  "gui.xintech_storage_transporters.empty": "Пусто",
+  "gui.xintech_storage_transporters.energy": "Энергия",
+  "tooltip.xintech_storage_transporters.stored_energy": "Энергия: %s",
+  "tooltip.xintech_storage_transporters.stored_fluid": "%s: %s",
+  "tooltip.xintech_storage_transporters.capacity": "Ёмкость: %s",
+  "tooltip.xintech_storage_transporters.item_transfer": "Передача: %s предм./с",
+  "tooltip.xintech_storage_transporters.fluid_transfer": "Передача: %s мБ/с",
+  "tooltip.xintech_storage_transporters.energy_transfer": "Передача: %s FE/т",
+
+  "block.xintech_storage_transporters.fluid_container": "Контейнер жидкостей",
+  "container.xintech_storage_transporters.fluid_container": "Контейнер жидкостей",
+
+  "item.xintech_storage_transporters.energy_container": "Контейнер энергии",
+  "block.xintech_storage_transporters.energy_container": "Контейнер энергии",
+  "container.xintech_storage_transporters.energy_container": "Контейнер энергии",
+
+  "block.xintech_storage_transporters.item_transporter": "Транспортёр предметов",
+  "block.xintech_storage_transporters.fluid_transporter": "Транспортёр жидкостей",
+  "block.xintech_storage_transporters.energy_transporter": "Транспортёр энергии",
+
+  "item.xintech_storage_transporters.wrench": "Гаечный ключ",
+  "tooltip.xintech_storage_transporters.wrench.desc": "Конфигуратор для настройки режимов работы транспортёров.",
+  "tooltip.xintech_storage_transporters.wrench.modes": "Режимы: Обычный, Извлечение и Отключён."
+}

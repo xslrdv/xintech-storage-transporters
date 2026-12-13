@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "xintech_storage_transporters:item_container",
+    "xintech_storage_transporters:item_cluster",
+    "xintech_storage_transporters:fluid_container",
+    "xintech_storage_transporters:energy_container",
+    "xintech_storage_transporters:item_transporter",
+    "xintech_storage_transporters:fluid_transporter",
+    "xintech_storage_transporters:energy_transporter"
+  ]
+}
