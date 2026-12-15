@@ -1,0 +1,12 @@
+{
+  "item.xintech_diving.diving_helmet": "Diving Helmet",
+  "item.xintech_diving.diving_helmet.desc": "Asdasdas asd.",
+  "toolip.xintech_diving.diving_helmet.mode": "Mode: %s",
+
+  "toolip.xintech_diving.stored_gas": "%s: %s",
+
+  "fluid_type.xintech_diving.oxygen": "Oxygen",
+
+  "item.xintech_diving.mini_oxygenator": "Mini Oxygenator",
+  "item.xintech_diving.mini_oxygenator.desc": "Asdasdas asdas dasasd."
+}
